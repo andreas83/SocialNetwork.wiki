@@ -6,6 +6,7 @@ so if you have any feature request, don't hesitate and post it here.
 + Groups
 + Friends
 + Custom Themes
++ Setup Script
 
 
 
