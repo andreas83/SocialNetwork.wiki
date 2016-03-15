@@ -1,12 +1,10 @@
-Welcome to the SocialNetwork wiki!
+# Feature Requests
 
-i like to use the wiki mainly as idea pool,
-so if you have any feature request, don't hesitate and post it here.
-
-+ Groups
-+ Friends
++ Groups,Friends and Permissions
 + Custom Themes
 + Setup Script
++ Backend (Dashboard) 
++ Chat
 
 
 
