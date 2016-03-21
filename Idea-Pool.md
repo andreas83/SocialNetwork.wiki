@@ -4,6 +4,6 @@
 + Custom Themes
 + Setup Script
 + Backend (Dashboard) 
-+ Chat
 + API Explorer
++ Translation
 
