@@ -6,4 +6,5 @@
 + Setup Script
 + API Explorer
 + Translation
++ Cloud Storage integration
 
